@@ -1,2 +1,2 @@
-# LOL
-TEST LOL
+# code ai 1
+test code ai 1
